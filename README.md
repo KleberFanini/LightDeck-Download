@@ -1,0 +1,1 @@
+# LightDeck Downloads — Releases oficiais
